@@ -1,2 +1,4 @@
-# Data_Contracts
-In this Repository, there going to be some exploratio of data contract cocncepts in a Databricks environment
+# Data Contracts
+In this Repository, I am going to explore data contract cocncepts in a Databricks environment.
+
+
